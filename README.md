@@ -1,1 +1,4 @@
-# yandexCrouwd
+# yandexCrowd
+
+- Для установки зависимостей используйте команду npm i
+- Для просмотра сайта используйте live server в vs code

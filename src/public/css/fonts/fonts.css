@@ -1,0 +1,34 @@
+@font-face {
+	font-family: 'Merriweather';
+	font-weight: 400;
+	src: url('./merriweather/Merriweather-Regular.ttf') format('ttf'),
+		url('./merriweather/Merriweather-Regular.woff') format('woff')
+}
+
+@font-face {
+	font-family: 'Merriweather';
+	font-weight: 700;
+	src: url('./merriweather/Merriweather-Bold.ttf') format('ttf'),
+		url('./merriweather/Merriweather-Bold.woff') format('woff');
+}
+
+@font-face {
+	font-family: 'Golos-text';
+	font-weight: 400;
+	src: url('./golos-text/GolosTextVF-Regular.woff') format('woff'),
+		url('./golos-text/GolosTextVF-Regular.woff2') format('woff2');
+}
+
+@font-face {
+	font-family: 'Golos-text';
+	font-weight: 500;
+	src: url('./golos-text/GolosTextVF-Regular.woff') format('woff'),
+		url('./golos-text/GolosTextVF-Regular.woff2') format('woff2');
+}
+
+@font-face {
+	font-family: 'Golos-text';
+	font-weight: 600;
+	src: url('./golos-text/GolosText-Bold.woff') format('woff'),
+		url('./golos-text/GolosText-Bold.woff2') format('woff2');
+}
